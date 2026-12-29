@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SeatBook — Library Seat Reservation</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>SeatBook</h1>
+  <p>Reserve a library seat before you walk in.</p>
+  <div id="userBar" class="hidden">
+    <span id="userLabel"></span>
+    <button id="logoutBtn" class="ghost">Log out</button>
+  </div>
+</header>
+
+<main>
+  <section id="authCard" class="card">
+    <div class="tabs">
+      <button id="tabLogin" class="active">Log in</button>
+      <button id="tabRegister">Register</button>
+    </div>
+    <label id="nameRow" class="hidden">Name <input id="name" autocomplete="name"></label>
+    <label>Email <input id="email" type="email" autocomplete="email"></label>
+    <label>Password <input id="password" type="password" autocomplete="current-password"></label>
+    <button id="authBtn" class="primary">Log in</button>
+    <p class="hint">Demo (if seeded): demo@seatbook.local / demo1234</p>
+    <p id="authError" class="error"></p>
+  </section>
+
+  <section id="app" class="hidden">
+    <div class="stats" id="stats"></div>
+
+    <div class="card">
+      <h2>Pick a time, then a seat</h2>
+      <div class="row">
+        <label>Date <input id="date" type="date"></label>
+        <label>From <input id="from" type="time" value="10:00"></label>
+        <label>To <input id="to" type="time" value="12:00"></label>
+        <button id="checkBtn" class="primary">Check seats</button>
+      </div>
+      <p class="hint">Max 4 hours per booking. Grey seats are taken for that window.</p>
+      <div id="zones"></div>
+      <p id="bookMsg"></p>
+    </div>
+
+    <div class="card">
+      <h2>My bookings</h2>
+      <ul id="myBookings" class="bookings"></ul>
+    </div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
