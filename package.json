@@ -1,0 +1,1 @@
+{"description":"Library seat reservation with JWT auth, SQL storage, and overlap-safe booking","engines":{"node":">=22.5"},"license":"MIT","main":"src/server.js","name":"seatbook-library-reservation","scripts":{"start":"node src/server.js","test":"node --test test/app.test.js"},"version":"1.0.0"}
